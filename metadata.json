@@ -1,0 +1,6 @@
+{
+  "name": "Salom Dunyo",
+  "description": "Oddiy va chiroyli Salom Dunyo (Hello World) ilovasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
